@@ -1,0 +1,8 @@
+streamlit==1.38.0
+geopandas==0.14.4
+pandas==2.2.2
+sqlalchemy==2.0.32
+psycopg2-binary==2.9.9
+folium==0.17.0
+streamlit-folium==0.22.0
+shapely==2.0.5
